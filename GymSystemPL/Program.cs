@@ -6,7 +6,7 @@ using GymSystemDAL.Data.DataSeed;
 using GymSystemDAL.Repositories.Classes;
 using GymSystemDAL.Repositories.Interfaces;
 using Microsoft.EntityFrameworkCore;
-
+  
 namespace GymSystemPL
 {
     public class Program
